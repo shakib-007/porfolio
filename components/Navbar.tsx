@@ -39,8 +39,8 @@ export default function Navbar() {
             animate={{ y: 0, opacity: 1 }}
             transition={{ duration: 0.5 }}
             className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled
-                    ? 'glass dark:bg-slate-900/80 bg-white/80 shadow-lg shadow-black/5'
-                    : 'bg-transparent'
+                ? 'glass dark:bg-slate-900/80 bg-white/80 shadow-lg shadow-black/5'
+                : 'bg-transparent'
                 }`}
         >
             <div className="section-container">
@@ -72,8 +72,15 @@ export default function Navbar() {
                             </button>
                         ))}
                         <a
+                            href="/MdShakiburRahmanResume.pdf"
+                            download
+                            className="ml-2 px-4 py-2 text-sm font-medium text-primary-600 dark:text-primary-400 border border-primary-200 dark:border-primary-800 rounded-lg hover:bg-primary-50 dark:hover:bg-primary-900/20 transition-all duration-200"
+                        >
+                            Resume
+                        </a>
+                        <a
                             href="mailto:shakibur.rahman.fahim@gmail.com"
-                            className="ml-3 px-4 py-2 text-sm font-semibold bg-gradient-to-r from-primary-500 to-primary-600 text-white rounded-lg hover:from-primary-600 hover:to-primary-700 transition-all duration-200 shadow-md hover:shadow-glow"
+                            className="ml-2 px-4 py-2 text-sm font-semibold bg-gradient-to-r from-primary-500 to-primary-600 text-white rounded-lg hover:from-primary-600 hover:to-primary-700 transition-all duration-200 shadow-md hover:shadow-glow"
                         >
                             Hire Me
                         </a>
@@ -143,8 +150,15 @@ export default function Navbar() {
                                 </button>
                             ))}
                             <a
+                                href="/MdShakiburRahmanResume.pdf"
+                                download
+                                className="mt-1 text-center px-4 py-3 text-sm font-medium text-primary-600 dark:text-primary-400 border border-primary-200 dark:border-primary-800 rounded-lg hover:bg-primary-50 dark:hover:bg-primary-900/20 transition-all duration-200"
+                            >
+                                Resume
+                            </a>
+                            <a
                                 href="mailto:shakibur.rahman.fahim@gmail.com"
-                                className="mt-2 text-center px-4 py-3 text-sm font-semibold bg-gradient-to-r from-primary-500 to-primary-600 text-white rounded-lg"
+                                className="mt-1 text-center px-4 py-3 text-sm font-semibold bg-gradient-to-r from-primary-500 to-primary-600 text-white rounded-lg"
                             >
                                 Hire Me
                             </a>

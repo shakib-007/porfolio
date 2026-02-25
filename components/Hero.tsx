@@ -107,7 +107,7 @@ export default function Hero() {
                             initial={{ opacity: 0, y: 20 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.6, delay: 0.6 }}
-                            className="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start mb-8"
+                            className="flex flex-col sm:flex-row flex-wrap gap-3 justify-center lg:justify-start mb-8"
                         >
                             <a
                                 href="#projects"
@@ -116,6 +116,14 @@ export default function Hero() {
                             >
                                 View My Work
                                 <span className="ml-2 group-hover:translate-x-1 inline-block transition-transform">→</span>
+                            </a>
+                            <a
+                                href="/MdShakiburRahmanResume.pdf"
+                                download
+                                className="group px-6 py-3 bg-white dark:bg-slate-800 text-slate-900 dark:text-white border border-slate-200 dark:border-slate-700 font-semibold rounded-xl shadow-md hover:shadow-xl transition-all duration-300 text-sm text-center flex items-center justify-center gap-2"
+                            >
+                                <Download size={18} className="text-primary-500 group-hover:animate-bounce" />
+                                Download Resume
                             </a>
                             <a
                                 href="#contact"
